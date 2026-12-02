@@ -54,43 +54,43 @@ const services = [
     icon: "/icons/AI-whatwedo1.svg",
     title: "Custom AI & Machine Learning Development",
     description:
-      "We design and build machine learning models trained on your data — predicting customer behaviour, detecting anomalies, classifying documents, or automating complex decision-making. Every model is validated against real-world scenarios before deployment.",
+      "We design and build machine learning models trained on your data to predict customer behaviour, detect anomalies, classify documents or automate complex decision-making. Every model is validated against real-world scenarios before deployment.",
   },
   {
     icon: "/icons/AI-whatwedo2.svg",
     title: "Generative AI Development",
     description:
-      "From custom LLM integrations and AI copilots to content generation tools and intelligent document processing — we build generative AI products using OpenAI, Anthropic Claude, LangChain, and open-source models that deliver genuine productivity gains.",
+      "From custom LLM integrations and AI copilots to content generation tools and intelligent document processing, we build generative AI products using OpenAI, Anthropic Claude, LangChain and open-source models that deliver genuine productivity gains.",
   },
   {
     icon: "/icons/AI-whatwedo3.svg",
     title: "AI Agent Development",
     description:
-      "We build autonomous AI agents that reason, plan, and execute multi-step tasks — from research agents that gather and synthesise information to workflow agents that handle approvals, scheduling, and data processing end-to-end.",
+      "We build autonomous AI agents that reason, plan and execute multi-step tasks. They include research agents that gather and synthesise information and workflow agents that handle approvals, scheduling and data processing end-to-end.",
   },
   {
     icon: "/icons/AI-whatwedo4.svg",
     title: "Conversational AI & Chatbot Development",
     description:
-      "AI-powered chatbots and virtual assistants that handle real conversations — customer support, internal helpdesks, lead qualification, and appointment booking — with NLU that actually works in production.",
+      "AI-powered chatbots and virtual assistants that handle real conversations across customer support, internal helpdesks, lead qualification and appointment booking, with language understanding that works in production.",
   },
   {
     icon: "/icons/AI-whatwedo5.svg",
     title: "Computer Vision Solutions",
     description:
-      "Vision AI systems for quality inspection, object detection, facial recognition, medical imaging, and retail analytics — trained on domain-specific datasets for accuracy that general-purpose models can't match.",
+      "Vision AI systems for quality inspection, object detection, facial recognition, medical imaging and retail analytics, built on domain-specific datasets to deliver accuracy that general-purpose models can't match.",
   },
   {
     icon: "/icons/AI-whatwedo6.svg",
     title: "AI-Powered Automation",
     description:
-      "We identify repetitive processes — invoice processing, data extraction, approval workflows, report generation — and replace them with intelligent automation that cuts processing time and reduces errors.",
+      "We identify repetitive processes, including invoice processing, data extraction, approval workflows and report generation, and replace them with intelligent automation that cuts processing time and reduces errors.",
   },
   {
     icon: "/icons/AIML.svg",
     title: "Predictive Analytics & Data Intelligence",
     description:
-      "Models that turn your historical data into forward-looking insight — demand forecasting, risk management, customer personalisation, and data-backed decisions that replace gut-feel with evidence.",
+      "Models that turn your historical data into forward-looking insight, from demand forecasting, risk management and customer personalisation to data-backed decisions that replace gut feel with evidence.",
   },
 ];
 
@@ -99,7 +99,7 @@ const engagementTypes = [
     icon: "/icons/AI-solution1.svg",
     title: "AI Consulting & Strategy",
     description:
-      "Not sure where AI fits? We help you identify the highest-value opportunities, assess your data readiness, and build a practical roadmap — before a single line of code is written.",
+      "Not sure where AI fits? Before a single line of code is written, we help you identify the highest-value opportunities, assess your data readiness and build a practical roadmap.",
   },
   {
     icon: "/icons/AI-solution2.svg",
@@ -111,13 +111,13 @@ const engagementTypes = [
     icon: "/icons/AI-solution3.svg",
     title: "AI Integration Services",
     description:
-      "We connect AI capabilities to your existing CRM, ERP, mobile apps, web platforms, and internal tools — no full system rebuild required.",
+      "We connect AI capabilities to your existing CRM, ERP, mobile apps, web platforms and internal tools, so there's no need for a full system rebuild.",
   },
   {
     icon: "/icons/AI-solution4.svg",
     title: "MLOps & AI Deployment",
     description:
-      "We set up infrastructure to deploy, monitor, and maintain your AI models in production — model drift monitoring, automated retraining pipelines, and version control included.",
+      "We set up infrastructure to deploy, monitor and maintain your AI models in production, with model drift monitoring, automated retraining pipelines and version control included.",
   },
 ];
 
@@ -126,13 +126,13 @@ const whyTrimsel = [
     icon: "/icons/AI-solution1.svg",
     title: "Tailored AI Systems, Not Templates",
     description:
-      "We build AI around your data, your workflows, and your users. Every model is trained on your domain — not generic patterns that happen to be close enough.",
+      "We build AI around your data, your workflows, and your users. Every model is trained on your domain,not generic patterns that happen to be close enough.",
   },
   {
     icon: "/icons/AI-solution2.svg",
     title: "Strong Technical Foundation",
     description:
-      "Our AI engineers work across ML, deep learning, NLP, computer vision, and generative AI — using Python, TensorFlow, PyTorch, LangChain, and Hugging Face.",
+      "Our AI engineers work across ML, deep learning, NLP, computer vision and generative AI, using Python, TensorFlow, PyTorch, LangChain and Hugging Face..",
   },
   {
     icon: "/icons/AI-solution3.svg",
@@ -144,19 +144,19 @@ const whyTrimsel = [
     icon: "/icons/AI-solution4.svg",
     title: "AI Integration with Your Existing Tech Stack",
     description:
-      "We integrate intelligent capabilities directly into your existing platforms — CRM, ERP, mobile apps, and web platforms — with minimal disruption to how your team works.",
+      "We integrate intelligent capabilities directly into your existing platforms, including CRM, ERP, mobile apps and web platforms, with minimal disruption to how your team works.",
   },
   {
     icon: "/icons/AI-solution5.svg",
     title: "Data Privacy and Compliance First",
     description:
-      "Every AI system is designed with GDPR, HIPAA, and SOC 2 compliance from day one — from training data handling to production deployment.",
+      "Every AI system is designed with GDPR, HIPAA and SOC 2 compliance from day one, covering everything from training data handling to production deployment.",
   },
   {
     icon: "/icons/AI-solution6.svg",
     title: "End-to-End AI Partnership",
     description:
-      "From strategy and data assessment to model training, deployment, and ongoing improvement — we stay involved for the full lifecycle, not just the build.",
+      "From strategy and data assessment to model training, deployment and ongoing improvement, we stay involved for the full lifecycle, not just the build.",
   },
 ];
 
@@ -327,7 +327,7 @@ export default function AI() {
         <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center text-white">
           <div>
             <p className="text-xl font-bold text-[#8F24FA]">12–18%</p>
-            <p className="text-sm font-medium mt-1 text-gray-300">NRW Reduction (KarIOT)</p>
+            <p className="text-sm font-medium mt-1 text-gray-300">NRW Reduction</p>
           </div>
           <div>
             <p className="text-xl font-bold text-[#8F24FA]">4–8 Weeks</p>
@@ -392,7 +392,7 @@ export default function AI() {
       <FeaturesGrid
         eyebrow="TYPES OF AI ENGAGEMENT"
         heading="AI Services Across Every Layer of Your Business"
-        description="From customer-facing products to back-end intelligence — we build AI that fits where your business needs it most."
+        description="From customer-facing products to back-end intelligence, we build AI that fits where your business needs it most."
         features={engagementTypes}
         columns={4}
         sectionClass="bg-gradient-to-br from-[#eef3f8] to-[#f7f4ef]"
@@ -438,7 +438,7 @@ export default function AI() {
       <GetInTouchBanner
         eyebrow="GET IN TOUCH"
         heading="Have an AI Problem Worth Solving?"
-        description="Tell us what you're trying to achieve. Whether you have a clear brief or just a business challenge — we'll give you an honest assessment of what AI can do. No commitment required."
+        description="Tell us what you're trying to achieve. Whether you have a clear brief or just a business challenge, we'll give you an honest assessment of what AI can do. No commitment required."
         ctaText="Let's Talk About Your AI Project"
         ctaLink="/contact-us"
         image="/AI&ML-getintouch.svg"
@@ -463,13 +463,12 @@ export default function AI() {
       <Testimonial />
 
       <IndustriesWeServe
-        description="We've built AI systems for businesses across healthcare, FinTech, IoT, logistics, retail, manufacturing, and SaaS — each with its own data landscape, compliance requirements, and domain-specific accuracy demands."
-      />
+        description="We've built AI systems for businesses across healthcare, FinTech, IoT, logistics, retail, manufacturing and SaaS, where every industry brings its own data landscape, compliance requirements and domain-specific accuracy demands."/>
 
       <Contactform
         eyebrow="GET IN TOUCH"
         heading="Got an AI Use Case? Let's Scope It Properly."
-        subheading="Tell our AI development team what problem you're trying to solve — we'll assess your data readiness, identify the right model approach, and tell you honestly what's achievable."
+        subheading="Tell our AI development team what problem you're trying to solve, we'll assess your data readiness, identify the right model approach, and tell you honestly what's achievable."
         formTitle="Start Your AI Project"
         defaultService="AI / ML"
       />
