@@ -9,16 +9,6 @@ export const caseStudies = {
       "EzyHelpers is an on-demand home services platform connecting homeowners with verified professionals for cleaning, plumbing, and repairs across major Indian cities.",
     tags: ["Mobile App", "Web Dev"],
   },
-  kariot: {
-    title: "KarIoT",
-    slug: "/portfolio/kariot-case-study",
-    img: "/Home/case-study-1.svg",
-    image: "/Home/case-study-1.svg",
-    btn: "bg-yellow-400 text-black",
-    description:
-      "KarIoT is a real-time fleet management platform using IoT sensors and GPS tracking to help logistics companies optimize routes and reduce operational costs.",
-    tags: ["IoT", "Cloud", "AI / ML"],
-  },
   xaber: {
     title: "Xaber",
     slug: "/portfolio/xaber-case-study",
