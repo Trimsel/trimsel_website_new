@@ -14,20 +14,6 @@ export const projects = [
       "EzyHelpers home services mobile app — booking screen, service categories, and provider profiles",
   },
   {
-    id: 2,
-    title: "KarIOT",
-    slug: "kariot-case-study",
-    subtitle:
-      "AI-Powered Smart Water Management — Real-Time Monitoring, Leak Detection & Predictive Maintenance",
-    description:
-      "KarIOT is a smart water management platform that uses IoT sensors and AI-driven forecasting to monitor water usage, detect leaks, and predict maintenance needs. We built the data pipeline, the AI forecasting models, the real-time monitoring dashboard, and the alerting system. In pilot deployments, our models achieved 12-18% reduction in non-revenue water loss.",
-    category: ["AI / ML", "MOBILE", "WEB"],
-    tech: ["Python", "TensorFlow", "AWS", "IoT", "React"],
-    image: "/projects/project2.svg",
-    imageAlt:
-      "KarIOT smart water management platform — IoT sensors and AI-driven monitoring dashboard",
-  },
-  {
     id: 3,
     title: "Xaber",
     slug: "xaber-case-study",
